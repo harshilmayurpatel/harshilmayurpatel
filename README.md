@@ -13,9 +13,14 @@ M.S. in Information Systems, Pace University (May 2026) · Jersey City, NJ · **
 | Project | What it is | Built with |
 |---|---|---|
 | **[Ask my AI](https://github.com/harshilmayurpatel/ask-my-ai)** | RAG assistant that answers recruiters' questions on my portfolio, plus voice-command intent detection. [Try it](https://harshilmayurpatel.github.io/) | LangChain · FAISS · FastAPI · GPT-OSS 120B · Docker |
+| **[Readmission Risk Analyzer](https://github.com/harshilmayurpatel/readmission-risk-analyzer)** | Predicts 30-day hospital readmissions from clinical notes plus EHR data, with SHAP explanations and handwritten-note views. [Try it](https://readmission-risk-analyzer.streamlit.app/) | Python · NLP · scikit-learn · XGBoost · SHAP · Streamlit |
 | **[Sokoban AI Solver](https://github.com/harshilmayurpatel/Sokoban-AI-Solver)** | Retro puzzle game with an AI that solves levels using DFS, BFS or A\* with deadlock pruning. [Play it](https://harshilmayurpatel.github.io/Sokoban-AI-Solver/) | JavaScript · Web Workers · search algorithms |
 | **[NBA Stats Scraper](https://github.com/harshilmayurpatel/nba-stats-scraper)** | Scrapes 5 seasons of team stats, analyzes and charts them in a live app. [Run it](https://data-scrapping-aonbno2rm9z9adkfkvaxwy.streamlit.app/) | Python · BeautifulSoup · Pandas · Streamlit |
 | **[EV Market Analysis](https://github.com/harshilmayurpatel/Electric-Vehicle-Data-Analysis)** | Tableau dashboard on 150K+ EV registrations: growth, makers, BEV vs. PHEV. [View it](https://public.tableau.com/app/profile/harshil.patel1403/viz/ElectricVehicleDataAnalysis_17743671212720/Dashboard1) | Tableau · Excel |
+
+#### Research
+
+**[Building Data Pipelines Using Python: A Hands-On Journey in Web Scraping, Analysis, and Visualization](https://harshilmayurpatel.github.io/#research)**, Proceedings of ICERI2025 (Seville, Spain), with Prof. Mary Tedeschi and co-authors.
 
 #### Toolkit
 
