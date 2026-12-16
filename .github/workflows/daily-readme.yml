@@ -1,0 +1,34 @@
+name: Daily README update
+
+on:
+  schedule:
+    - cron: "17 14 * * *"   # every day at 14:17 UTC
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stamp the date in README
+        run: |
+          today=$(date -u +"%B %-d, %Y")
+          line="<sub>Last updated: ${today}</sub>"
+          if grep -q '<!-- last-updated:start -->' README.md; then
+            sed -i "/<!-- last-updated:start -->/,/<!-- last-updated:end -->/c\\<!-- last-updated:start -->\n${line}\n<!-- last-updated:end -->" README.md
+          else
+            printf '\n<!-- last-updated:start -->\n%s\n<!-- last-updated:end -->\n' "$line" >> README.md
+          fi
+
+      - name: Commit as Harshil (so it counts toward the contribution graph)
+        run: |
+          git config user.name "Harshil Mayur Patel"
+          git config user.email "237145593+harshilmayurpatel@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet && { echo "No change today"; exit 0; }
+          git commit -m "Update README: $(date -u +%Y-%m-%d)"
+          git push
