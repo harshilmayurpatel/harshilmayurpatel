@@ -28,3 +28,7 @@ M.S. in Information Systems, Pace University (May 2026) · Jersey City, NJ · **
 **GenAI:** LangChain · RAG · FAISS · prompt engineering · OpenAI API · Groq<br>
 **Data:** SQL (MySQL, PostgreSQL) · MongoDB · Pandas · NumPy · Power BI · Tableau<br>
 **Deploy:** FastAPI · Docker · AWS (EC2, S3) · Render · GitHub Actions
+
+<!-- last-updated:start -->
+<sub>Last updated: December 16, 2026</sub>
+<!-- last-updated:end -->
