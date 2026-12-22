@@ -30,5 +30,5 @@ M.S. in Information Systems, Pace University (May 2026) · Jersey City, NJ · **
 **Deploy:** FastAPI · Docker · AWS (EC2, S3) · Render · GitHub Actions
 
 <!-- last-updated:start -->
-<sub>Last updated: December 21, 2026</sub>
+<sub>Last updated: December 22, 2026</sub>
 <!-- last-updated:end -->
